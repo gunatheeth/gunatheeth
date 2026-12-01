@@ -1,8 +1,11 @@
 # 👋 Hi, I'm Gunatheeth Reddy Jampala
 
-🎓 MSc in Software Design with AI @ Technological University of the Shannon, Ireland | First Class Honours 
-🔬 Researching **dark pattern detection** using Transformer-based NLP + GDPR mapping  
-🤖 Passionate about AI apps, NLP, and data-driven solutions  
+🎓 MSc in Software Design with AI, First Class Honours — Technological University of the Shannon, Ireland
+
+🔬 For my MSc team project, I built the React interface for Dark Pattern Detector, which lets users review flagged website elements and export audit reports.
+
+🤖 I build AI applications and work with Python, SQL, and React.
+
 🌍 Open to full-time graduate and junior roles in software development, data analysis, and application support across Ireland.
 
 ---
