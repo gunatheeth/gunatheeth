@@ -2,7 +2,7 @@
 
 🎓 MSc in Software Design with AI, First Class Honours — Technological University of the Shannon, Ireland
 
-🔬 For my MSc team project, I built the React interface for Dark Pattern Detector, which lets users review flagged website elements and export audit reports.
+🔬 For my MSc team project, I built the React interface for Dark Pattern Detector, which lets users review flagged website elements and         export audit reports.
 
 🤖 I build AI applications and work with Python, SQL, and React.
 
