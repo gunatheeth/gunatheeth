@@ -3,7 +3,7 @@
 🎓 MSc in Software Design with AI @ Technological University of the Shannon, Ireland  
 🔬 Researching **dark pattern detection** using Transformer-based NLP + GDPR mapping  
 🤖 Passionate about AI apps, NLP, and data-driven solutions  
-🌍 Open to opportunities globally — internships, graduate roles, remote
+🌍 Open to full-time graduate and junior roles in software development, data analysis, and application support across Ireland.
 
 ---
 
