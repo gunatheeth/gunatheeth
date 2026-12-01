@@ -25,9 +25,11 @@
 
 ## 🚀 Featured Projects
 
-### 🔍 Dark Pattern Detector *(MSc Thesis)*
-> AI system that detects deceptive UI patterns on websites and maps them to GDPR regulations using Transformer-based NLP and web scraping.  
-> `Python` `HuggingFace Transformers` `BeautifulSoup` `GDPR`
+### 🔍 Dark Pattern Detector (MSc Team Project)
+
+Built the React interface for a website auditing tool. Connected the frontend to the audit API so users could review flagged elements on screenshots, see risk scores and severity levels, and export reports in PDF, PNG, or JSON.
+
+**Frontend:** React, Vite, Tailwind CSS, REST API integration
 
 ### 🏎️ [F1 Driver Performance Analyzer](https://github.com/gunatheeth/f1-driver-performance-analyzer)
 > Race telemetry analytics system analysing lap times, speed curves and race metrics across Formula 1 sessions.  
